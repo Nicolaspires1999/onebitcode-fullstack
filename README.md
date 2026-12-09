@@ -10,6 +10,13 @@ Registro da minha evolução nos exercícios do curso **Full Stack JavaScript** 
 | 02 | Teste de velocidade e cálculo de dano | [Dia 02](01-javascript/dia-02/) |
 | 03 | Conversor de medidas | [Dia 03](01-javascript/dia-03/conversor-de-medidas/) |
 
+| 04 | Visitando Novas Cidades (exemplo ilustrativo com IA) | [Dia 04](01-javascript/dia-04/visitando-novas-cidades/) |
+| 05–06 | Menu, controle financeiro, tabuada e palíndromos | [Exercícios 05–06](01-javascript/exercicios-05-e-06/) |
+
+## Prática complementar com IA
+
+- [Lista de compras interativa — arrays](pratica-complementar-ia/01-javascript/01-lista-de-compras/)
+
 ## ▶️ Como estudar
 Entre na pasta de cada dia e abra os arquivos do exercício. Para projetos com HTML, abra o `index.html` no navegador. Os exemplos com `prompt()` e `alert()` são executados no ambiente do navegador.
 
