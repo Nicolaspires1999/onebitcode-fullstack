@@ -17,6 +17,8 @@ Registro da minha evolução nos exercícios do curso **Full Stack JavaScript** 
 
 - [Lista de compras interativa — arrays](pratica-complementar-ia/01-javascript/01-lista-de-compras/)
 
+- [Fila de atendimento — manipulação de arrays](pratica-complementar-ia/01-javascript/02-fila-de-atendimento/)
+
 ## ▶️ Como estudar
 Entre na pasta de cada dia e abra os arquivos do exercício. Para projetos com HTML, abra o `index.html` no navegador. Os exemplos com `prompt()` e `alert()` são executados no ambiente do navegador.
 
