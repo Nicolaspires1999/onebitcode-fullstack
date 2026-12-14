@@ -19,6 +19,8 @@ Registro da minha evolução nos exercícios do curso **Full Stack JavaScript** 
 
 - [Fila de atendimento — manipulação de arrays](pratica-complementar-ia/01-javascript/02-fila-de-atendimento/)
 
+- [Pilha de cartas — prática LIFO](pratica-complementar-ia/01-javascript/03-pilha-de-cartas/)
+
 ## ▶️ Como estudar
 Entre na pasta de cada dia e abra os arquivos do exercício. Para projetos com HTML, abra o `index.html` no navegador. Os exemplos com `prompt()` e `alert()` são executados no ambiente do navegador.
 
