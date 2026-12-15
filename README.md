@@ -21,6 +21,8 @@ Registro da minha evolução nos exercícios do curso **Full Stack JavaScript** 
 
 - [Pilha de cartas — prática LIFO](pratica-complementar-ia/01-javascript/03-pilha-de-cartas/)
 
+- [Controle de estoque — arrays bidimensionais](pratica-complementar-ia/01-javascript/04-controle-de-estoque/)
+
 ## ▶️ Como estudar
 Entre na pasta de cada dia e abra os arquivos do exercício. Para projetos com HTML, abra o `index.html` no navegador. Os exemplos com `prompt()` e `alert()` são executados no ambiente do navegador.
 
