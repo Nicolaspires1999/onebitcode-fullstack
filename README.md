@@ -23,6 +23,8 @@ Registro da minha evolução nos exercícios do curso **Full Stack JavaScript** 
 
 - [Controle de estoque — arrays bidimensionais](pratica-complementar-ia/01-javascript/04-controle-de-estoque/)
 
+- [Cadastro de livros — objetos](pratica-complementar-ia/01-javascript/05-cadastro-de-livros/)
+
 ## ▶️ Como estudar
 Entre na pasta de cada dia e abra os arquivos do exercício. Para projetos com HTML, abra o `index.html` no navegador. Os exemplos com `prompt()` e `alert()` são executados no ambiente do navegador.
 
