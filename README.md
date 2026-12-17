@@ -25,6 +25,8 @@ Registro da minha evolução nos exercícios do curso **Full Stack JavaScript** 
 
 - [Cadastro de livros — objetos](pratica-complementar-ia/01-javascript/05-cadastro-de-livros/)
 
+- [Cadastro de imóveis — prática de objetos](pratica-complementar-ia/01-javascript/06-cadastro-de-imoveis/)
+
 ## ▶️ Como estudar
 Entre na pasta de cada dia e abra os arquivos do exercício. Para projetos com HTML, abra o `index.html` no navegador. Os exemplos com `prompt()` e `alert()` são executados no ambiente do navegador.
 
